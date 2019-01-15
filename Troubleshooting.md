@@ -14,6 +14,12 @@ These usually indicate an issue with the installation of [librtldsr](https://git
 The error codes are described here:
 http://libusb.sourceforge.net/api-1.0/group__libusb__misc.html
 
-## TODO
 
-# TODO
+# Library Loading
+
+## Windows
+
+## Linux
+
+## MacOS
+
